@@ -1,0 +1,32 @@
+{
+  "generated_at": "2025-11-25T00:51:05.805741",
+  "pair": "BTC/USDT",
+  "price": 88318.04,
+  "category": "TREND_INDICATORS",
+  "moving_averages": {
+    "sma_20": 87286.8045,
+    "sma_50": 86842.64660000001,
+    "sma_200": 89002.8152,
+    "crossovers": {
+      "no_major_cross": true
+    }
+  },
+  "adx": {
+    "adx": 25.548970998707798,
+    "di_plus": 29.248999422248605,
+    "di_minus": 11.673534217947736,
+    "strength": "STRONG",
+    "direction": "BULLISH"
+  },
+  "parabolic_sar": {
+    "value": 86803.16112490017,
+    "trend": "bullish"
+  },
+  "trend_summary": {
+    "bullish_signals": 0,
+    "bearish_signals": 1,
+    "bullish_percentage": 0.0,
+    "conclusion": "\ud83d\udfe2 TENDANCE HAUSSI\u00c8RE FORTE",
+    "strength": "STRONG"
+  }
+}
